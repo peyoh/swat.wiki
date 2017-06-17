@@ -111,9 +111,7 @@ CWE-250
 - Don't Use Unvalidated Forwards or Redirects	An unvalidated forward can allow an attacker to access private content without authentication. Unvalidated redirects allow an attacker to lure victims into visiting malicious sites. Prevent these from occurring by conducting the appropriate access controls checks before sending the user to the given location.    
     
 
-
-2017 Sysm confidential   
-Internal use only.   
+  
 
 ## Additional Resources
 - Тенденции в сигурността на ИКТ, Велиян Димитров, монография, издателство “Авангард”, София, 2017 г. ISBN 978-619-160-766-2
